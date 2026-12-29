@@ -27,6 +27,8 @@ server:
           delete: true      # enables delete specifically
 auth:
   methods:
+    password:
+      enabled: false
     oidc:
       enabled: true
       clientId: filebrowser

@@ -20,7 +20,7 @@ services:
   reverse-proxy:
     # See https://hub.docker.com/_/nginx
     # See /docker/nginx-acme for details.
-    image: 'nginx:1.29.2'
+    image: 'nginx:latest'
     container_name: reverse-proxy
     restart: unless-stopped        
     network_mode: host    

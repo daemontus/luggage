@@ -2,7 +2,7 @@ services:
   # Icon:
   #   https://github.com/maschhoff/docker/raw/master/filebrowser/35781395.png
   services-file-browser:
-    image: gtstef/filebrowser:beta
+    image: gtstef/filebrowser:stable
     restart: unless-stopped
     container_name: services-file-browser
     environment:
